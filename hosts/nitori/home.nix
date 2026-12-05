@@ -124,6 +124,5 @@ in
     }
   ];
 
-  programs.vscode.enable = true;
   home.stateVersion = "24.05";
 }
