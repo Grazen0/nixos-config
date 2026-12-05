@@ -15,7 +15,6 @@
     ../../components/nixos/graphical
     ../../components/nixos/laptop
     ../../components/nixos/nvidia
-    # ../../components/nixos/obs-virtual-camera
 
     (lib'.mkUserModule {
       username = "jdgt";
@@ -30,6 +29,20 @@
 
   programs.nix-ld.enable = true;
   programs.steam.enable = true;
+
+  programs.obs-studio = {
+    enable = true;
+    enableVirtualCamera = true;
+    package = (pkgs.obs-studio.override { cudaSupport = true; });
+    plugins = with pkgs.obs-studio-plugins; [
+      obs-gstreamer
+      obs-pipewire-audio-capture
+      obs-vaapi
+      obs-vkcapture
+      wlrobs
+    ];
+  };
+  users.users.jdgt.extraGroups = [ "video" ]; # required as well as enableVirtualCamera
 
   services.openssh = {
     enable = true;

@@ -1,8 +1,6 @@
 {
   config,
-  lib,
   pkgs,
-  customPkgs,
   inputs,
   ...
 }:
@@ -16,7 +14,6 @@
   programs.foot.enable = true;
   programs.zathura.enable = true;
   programs.swayimg.enable = true;
-  programs.obs-studio.enable = true;
 
   programs.fuzzel.enable = true;
   programs.waybar.enable = true;

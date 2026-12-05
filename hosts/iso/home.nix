@@ -28,10 +28,5 @@ in
     file-roller
   ];
 
-  programs = {
-    jetbrains.enable = mkForce false;
-    obs-studio.enable = mkForce false;
-  };
-
   home.stateVersion = "24.05";
 }
