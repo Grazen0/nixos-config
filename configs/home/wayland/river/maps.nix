@@ -9,11 +9,11 @@
 {
   home.packages =
     with pkgs;
-    lib.optionals config.wayland.windowManager.river.enable [
+    lib.optionals config.wayland.windowManager.river-classic.enable [
       wtype
     ];
 
-  wayland.windowManager.river.settings =
+  wayland.windowManager.river-classic.settings =
     let
       inherit (lib) mergeAttrsList genList;
       inherit (lib'.river) tagNum tagNumStr spawn;

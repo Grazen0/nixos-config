@@ -11,11 +11,11 @@
     ./spawn.nix
   ];
 
-  home.sessionVariables = lib.mkIf config.wayland.windowManager.river.enable {
+  home.sessionVariables = lib.mkIf config.wayland.windowManager.river-classic.enable {
     MOZ_ENABLE_WAYLAND = "1";
   };
 
-  wayland.windowManager.river = rec {
+  wayland.windowManager.river-classic = rec {
     package = null; # Let river NixOS module handle this
 
     settings = with config.scheme; {

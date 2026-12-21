@@ -5,7 +5,7 @@
   ...
 }:
 {
-  wayland.windowManager.river.settings.spawn =
+  wayland.windowManager.river-classic.settings.spawn =
     let
       inherit (lib) concatStringsSep escapeShellArg;
 

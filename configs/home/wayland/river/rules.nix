@@ -1,6 +1,6 @@
 { lib', ... }:
 {
-  wayland.windowManager.river.settings.rule-add =
+  wayland.windowManager.river-classic.settings.rule-add =
     let
       inherit (lib'.river) tagNumStr;
     in
