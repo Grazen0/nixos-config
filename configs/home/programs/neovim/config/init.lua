@@ -461,6 +461,9 @@ local servers = {
   gopls = {},
   html = {},
   jsonls = {},
+  kotlin_lsp = {
+    cmd = { require('nix').kotlin_server, '--stdio' },
+  },
   lua_ls = {
     on_init = function(client)
       if client.workspace_folders then
