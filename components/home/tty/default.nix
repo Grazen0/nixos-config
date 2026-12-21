@@ -8,7 +8,6 @@
   programs.fastfetch.enable = true;
   programs.fish.enable = true;
   programs.neovim.enable = true;
-  programs.bat.enable = true;
   programs.btop.enable = true;
   programs.eza.enable = true;
   programs.fzf.enable = true;

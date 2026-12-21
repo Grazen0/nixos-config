@@ -1,19 +1,5 @@
-{ pkgs, inputs, ... }:
+{ pkgs, ... }:
 {
-  ristate = pkgs.ristate.override (prev: {
-    rustPlatform = prev.rustPlatform // {
-      buildRustPackage =
-        args:
-        prev.rustPlatform.buildRustPackage (
-          args
-          // {
-            src = inputs.ristate;
-            cargoHash = "sha256-6uvIc69x/yHkAC3GJUuYGcCbpVyX/mb/pXLf+BQC+48=";
-          }
-        );
-    };
-  });
-
   fceux = pkgs.fceux.overrideAttrs (prev: {
     postInstall = ''
       ${prev.postInstall or ""}

@@ -70,11 +70,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    spicetify-nix = {
-      url = "github:Gerg-L/spicetify-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     aphrodite-terminal-theme = {
       url = "github:win0err/aphrodite-terminal-theme";
       flake = false;
@@ -92,11 +87,6 @@
       flake = false;
     };
 
-    ristate = {
-      url = "github:ViniciusSSilva/ristate";
-      flake = false;
-    };
-
     nix-gaming = {
       url = "github:fufexan/nix-gaming";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -106,7 +96,6 @@
       url = "git+https://codeberg.org/Grazen0/mines";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
   };
 
   nixConfig = {

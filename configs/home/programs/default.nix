@@ -1,7 +1,6 @@
 {
 
   imports = [
-    ./bat
     ./btop
     ./direnv
     ./fastfetch
@@ -18,11 +17,9 @@
     ./ncmpcpp
     ./neovim
     ./rofi
-    ./spicetify
     ./ssh
     ./swayimg
     ./swaylock
-    ./taskwarrior
     ./tmux
     ./waybar
     ./yazi
